@@ -1,0 +1,640 @@
+{
+  "users": [
+    {
+      "id": "usr-1",
+      "name": "Priya Sharma",
+      "email": "priya@techcorp.com",
+      "password": "Reset@121509",
+      "company": "TechCorp Solutions",
+      "companySettings": {
+        "name": "TechCorp Solutions",
+        "industry": "Engineering / Software",
+        "size": "51-200",
+        "website": "https://techcorp.io",
+        "description": "Building next-generation SaaS tools for Indian retail shops.",
+        "city": "Mumbai",
+        "brandColor": "#2B4FFF",
+        "tagline": "We're hiring! Join our team.",
+        "logo": ""
+      }
+    },
+    {
+      "id": "usr-1782214910374",
+      "name": "New HR Test",
+      "email": "newhr@testco.com",
+      "password": "test123",
+      "company": "TestCo",
+      "companySettings": {
+        "name": "TestCo",
+        "industry": "Not specified",
+        "size": "1-10",
+        "website": "",
+        "description": "",
+        "city": "",
+        "brandColor": "#2B4FFF",
+        "tagline": "We're hiring!",
+        "logo": ""
+      }
+    },
+    {
+      "id": "usr-1782218361660",
+      "name": "Aaditya ",
+      "email": "adityatab2611@gmail.com",
+      "password": "9958760596",
+      "company": "Dpa tech ",
+      "companySettings": {
+        "name": "Dpa tech ",
+        "industry": "Not specified",
+        "size": "1-10",
+        "website": "",
+        "description": "",
+        "city": "",
+        "brandColor": "#2B4FFF",
+        "tagline": "We're hiring!",
+        "logo": ""
+      }
+    },
+    {
+      "id": "usr-1782295533491",
+      "name": "Aaditya ",
+      "email": "adityatab26111@gmail.com",
+      "password": "21345209008",
+      "company": "Dpa tech ",
+      "companySettings": {
+        "name": "Dpa tech ",
+        "industry": "Not specified",
+        "size": "1-10",
+        "website": "",
+        "description": "",
+        "city": "",
+        "brandColor": "#2B4FFF",
+        "tagline": "We're hiring!",
+        "logo": ""
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "userId": "usr-1",
+      "title": "Senior React Developer",
+      "department": "Engineering",
+      "location": "Mumbai",
+      "type": "Full-time",
+      "mode": "Remote",
+      "minExperience": 4,
+      "salaryMin": "800000",
+      "salaryMax": "1400000",
+      "hideSalary": false,
+      "requiredSkills": [
+        "React.js",
+        "TypeScript",
+        "Node.js"
+      ],
+      "preferredSkills": [
+        "GraphQL",
+        "Docker",
+        "AWS"
+      ],
+      "description": "We are looking for a Senior React Developer to join our growing tech team. You will lead the development of our customer-facing web applications, collaborate with designers, and mentor junior developers.",
+      "responsibilities": [
+        "Develop scalable, performant React applications",
+        "Mentor a team of 3 junior front-end engineers",
+        "Optimize application performance and code quality"
+      ],
+      "qualifications": "B.Tech/BE in Computer Science or equivalent. Must have a strong portfolio of React applications.",
+      "status": "Active",
+      "posted": "2026-06-14T08:00:00Z",
+      "deadline": "2026-07-31",
+      "clicks": 92
+    },
+    {
+      "id": "job-2",
+      "userId": "usr-1",
+      "title": "HR Operations Manager",
+      "department": "Human Resources",
+      "location": "Mumbai",
+      "type": "Full-time",
+      "mode": "On-site",
+      "minExperience": 5,
+      "salaryMin": "600000",
+      "salaryMax": "1000000",
+      "hideSalary": false,
+      "requiredSkills": [
+        "HR Operations",
+        "Recruiting",
+        "Employee Engagement"
+      ],
+      "preferredSkills": [
+        "WorkIndia",
+        "Payroll Management",
+        "HRIS"
+      ],
+      "description": "Manage end-to-end recruitment and HR operations for our manufacturing division.",
+      "responsibilities": [
+        "Handle full-cycle recruitment",
+        "Manage employee records and payroll",
+        "Drive monthly engagement initiatives"
+      ],
+      "qualifications": "MBA in HR or equivalent. Manufacturing industry experience is a plus.",
+      "status": "Active",
+      "posted": "2026-06-16T08:00:00Z",
+      "deadline": "2026-07-15",
+      "clicks": 42
+    },
+    {
+      "id": "job-1782217706774",
+      "userId": "usr-1",
+      "title": "Social media manager",
+      "department": "Marketing ",
+      "location": "Delhi ",
+      "type": "Full-time",
+      "mode": "On-site",
+      "minExperience": "0",
+      "salaryMin": "300000",
+      "salaryMax": "600000",
+      "hideSalary": false,
+      "requiredSkills": [
+        "social media",
+        "instagram",
+        "fab",
+        "meta ads"
+      ],
+      "preferredSkills": [],
+      "description": "Hello ",
+      "responsibilities": [
+        "helo "
+      ],
+      "qualifications": "Graduate ",
+      "status": "Active",
+      "posted": "2026-06-23T12:28:26.774Z",
+      "deadline": "2026-06-30",
+      "clicks": 20
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c-1782294633051",
+      "jobId": "job-1",
+      "name": "Aaditya Manual",
+      "email": "aaditya.manual@example.com",
+      "phone": "+91 99999 77777",
+      "location": "",
+      "currentCompany": "",
+      "currentDesignation": "",
+      "experienceYears": 0,
+      "currentSalary": "",
+      "expectedSalary": "",
+      "noticePeriod": "",
+      "linkedinUrl": "",
+      "resumePath": "",
+      "resumeOriginalName": "",
+      "resumeText": "Aaditya Manual is a Senior Frontend Engineer with ReactJS, Redux, Node.js experience.",
+      "appliedDate": "2026-06-24T09:50:33.051Z",
+      "status": "New",
+      "notes": "",
+      "aiResult": {
+        "overall_score": 38,
+        "match_label": "Low Match",
+        "summary": "Aaditya Manual is a fresher with minimal work of experience, skilled in react, node.js, redux. This candidate has limited alignment with the Senior React Developer requirements but may be considered for other roles. Note: Experience (0 yrs) below requirement (4 yrs).",
+        "skills_match": [
+          {
+            "skill": "React.js",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          },
+          {
+            "skill": "TypeScript",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          },
+          {
+            "skill": "Node.js",
+            "matched": true,
+            "evidence": "Found in resume/profile"
+          }
+        ],
+        "extracted_info": {
+          "skills": [
+            "react",
+            "node.js",
+            "redux"
+          ],
+          "experience": "0 years",
+          "education": "Not specified",
+          "certifications": [],
+          "previous_companies": []
+        },
+        "score_breakdown": {
+          "skills": 45,
+          "experience": 10,
+          "education": 60,
+          "communication": 55
+        },
+        "red_flags": [
+          "Experience (0 yrs) below requirement (4 yrs)",
+          "Resume content is very limited"
+        ],
+        "standout_positives": [
+          "Formally structured application"
+        ]
+      }
+    },
+    {
+      "id": "c-1782294465675",
+      "jobId": "job-1",
+      "name": "Aaditya Test",
+      "email": "aaditya.test@example.com",
+      "phone": "+91 99999 88888",
+      "location": "",
+      "currentCompany": "",
+      "currentDesignation": "",
+      "experienceYears": 0,
+      "currentSalary": "",
+      "expectedSalary": "",
+      "noticePeriod": "Immediately Available",
+      "linkedinUrl": "",
+      "resumePath": "",
+      "resumeOriginalName": "",
+      "resumeText": "Aaditya Test is a Senior Frontend Engineer with ReactJS, Redux, Node.js experience. Worked at Google for 4 years. B.Tech in CSE.",
+      "appliedDate": "2026-06-24T09:47:45.675Z",
+      "status": "New",
+      "notes": "",
+      "aiResult": {
+        "overall_score": 43,
+        "match_label": "Low Match",
+        "summary": "Aaditya Test is a fresher with minimal work of experience, skilled in react, node.js, redux. This candidate has limited alignment with the Senior React Developer requirements but may be considered for other roles. Note: Experience (0 yrs) below requirement (4 yrs).",
+        "skills_match": [
+          {
+            "skill": "React.js",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          },
+          {
+            "skill": "TypeScript",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          },
+          {
+            "skill": "Node.js",
+            "matched": true,
+            "evidence": "Found in resume/profile"
+          }
+        ],
+        "extracted_info": {
+          "skills": [
+            "react",
+            "node.js",
+            "redux"
+          ],
+          "experience": "0 years",
+          "education": "Bachelors",
+          "certifications": [],
+          "previous_companies": [
+            "Google for"
+          ]
+        },
+        "score_breakdown": {
+          "skills": 45,
+          "experience": 10,
+          "education": 80,
+          "communication": 75
+        },
+        "red_flags": [
+          "Experience (0 yrs) below requirement (4 yrs)"
+        ],
+        "standout_positives": [
+          "Immediately available"
+        ]
+      }
+    },
+    {
+      "id": "c-1782217835143",
+      "jobId": "job-1782217706774",
+      "name": "Aaditya ",
+      "email": "adityatab2611@gmail.com",
+      "phone": "9958760596",
+      "location": "delhi ",
+      "currentCompany": "",
+      "currentDesignation": "Social Media Mangaer",
+      "experienceYears": 4,
+      "currentSalary": "300000",
+      "expectedSalary": "500000",
+      "noticePeriod": "Immediately Available",
+      "linkedinUrl": "",
+      "resumePath": "uploads/1782217835141-Aaditya_Resumes_20260601_163939_0000.pdf",
+      "resumeOriginalName": "Aaditya_Resumes_20260601_163939_0000.pdf",
+      "resumeText": "Aaditya  Social Media Mangaer  4 years",
+      "appliedDate": "2026-06-23T12:30:35.143Z",
+      "status": "Interview Scheduled",
+      "notes": "",
+      "aiResult": {
+        "overall_score": 61,
+        "match_label": "Partial Match",
+        "summary": "Aaditya  is a mid-to-senior professional with 4 years of experience. This candidate shows good potential for the Social media manager role with some skill gaps to address. Note: Lacks most required core skills.",
+        "skills_match": [
+          {
+            "skill": "social media",
+            "matched": true,
+            "evidence": "Found in resume/profile"
+          },
+          {
+            "skill": "instagram",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          },
+          {
+            "skill": "fab",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          },
+          {
+            "skill": "meta ads",
+            "matched": false,
+            "evidence": "Not mentioned in resume"
+          }
+        ],
+        "extracted_info": {
+          "skills": [
+            "social media",
+            "instagram",
+            "fab"
+          ],
+          "experience": "4 years",
+          "education": "Not specified",
+          "certifications": [],
+          "previous_companies": []
+        },
+        "score_breakdown": {
+          "skills": 39,
+          "experience": 98,
+          "education": 60,
+          "communication": 55
+        },
+        "red_flags": [
+          "Lacks most required core skills",
+          "Resume content is very limited"
+        ],
+        "standout_positives": [
+          "Exceeds experience requirement by 4 years",
+          "Immediately available"
+        ]
+      }
+    },
+    {
+      "id": "c-1",
+      "jobId": "job-1",
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@example.com",
+      "phone": "+91 98765 43210",
+      "location": "Mumbai",
+      "currentCompany": "WebCraft Technologies",
+      "currentDesignation": "React Developer",
+      "experienceYears": 5,
+      "currentSalary": "900000",
+      "expectedSalary": "1200000",
+      "noticePeriod": "30 days",
+      "linkedinUrl": "https://linkedin.com/in/rahulsharma",
+      "resumePath": "",
+      "resumeOriginalName": "",
+      "appliedDate": "2026-06-20T10:00:00Z",
+      "status": "Rejected",
+      "notes": "Excellent React portfolio. Strong technical skills. Recommend for interview.",
+      "aiResult": {
+        "overall_score": 91,
+        "match_label": "Strong Match",
+        "summary": "Rahul is a highly qualified Senior React Developer with 5 years of production experience. He has led a team of 3 front-end developers and has deep TypeScript and Node.js proficiency. His notice period is manageable and salary expectations fall within range.",
+        "skills_match": [
+          {
+            "skill": "React.js",
+            "matched": true,
+            "evidence": "5 years production React.js experience"
+          },
+          {
+            "skill": "TypeScript",
+            "matched": true,
+            "evidence": "Mentioned in current role and projects"
+          },
+          {
+            "skill": "Node.js",
+            "matched": true,
+            "evidence": "3 years backend Node.js experience"
+          }
+        ],
+        "extracted_info": {
+          "skills": [
+            "React.js",
+            "TypeScript",
+            "Node.js",
+            "Redux",
+            "Git",
+            "CSS",
+            "Firebase"
+          ],
+          "experience": "5 years",
+          "education": "B.Tech Computer Science, VIT University 2019",
+          "certifications": [
+            "AWS Certified Developer"
+          ],
+          "previous_companies": [
+            "WebCraft Technologies",
+            "TechStartup Pvt Ltd"
+          ]
+        },
+        "score_breakdown": {
+          "skills": 94,
+          "experience": 90,
+          "education": 85,
+          "communication": 82
+        },
+        "red_flags": [],
+        "standout_positives": [
+          "5 years React production experience",
+          "Led team of 3 developers",
+          "AWS certified"
+        ]
+      }
+    },
+    {
+      "id": "c-2",
+      "jobId": "job-1",
+      "name": "Sneha Patel",
+      "email": "sneha.patel@example.com",
+      "phone": "+91 97777 66666",
+      "location": "Pune",
+      "currentCompany": "FigmaStudio",
+      "currentDesignation": "UI Developer",
+      "experienceYears": 3,
+      "currentSalary": "650000",
+      "expectedSalary": "900000",
+      "noticePeriod": "15 days",
+      "linkedinUrl": "",
+      "resumePath": "",
+      "resumeOriginalName": "",
+      "appliedDate": "2026-06-21T11:00:00Z",
+      "status": "Shortlisted",
+      "notes": "",
+      "aiResult": {
+        "overall_score": 74,
+        "match_label": "Good Match",
+        "summary": "Sneha has 3 years of UI development experience with strong React fundamentals. Her TypeScript depth is limited, and she lacks Node.js backend experience. However, her short notice period and proactive portfolio are positives.",
+        "skills_match": [
+          {
+            "skill": "React.js",
+            "matched": true,
+            "evidence": "React.js used in 3 portfolio projects"
+          },
+          {
+            "skill": "TypeScript",
+            "matched": false,
+            "evidence": "Not mentioned explicitly in resume"
+          },
+          {
+            "skill": "Node.js",
+            "matched": false,
+            "evidence": "No backend experience mentioned"
+          }
+        ],
+        "extracted_info": {
+          "skills": [
+            "React.js",
+            "Figma",
+            "HTML",
+            "CSS",
+            "Photoshop",
+            "JavaScript"
+          ],
+          "experience": "3 years",
+          "education": "BFA Graphic Design, Pune University 2022",
+          "certifications": [],
+          "previous_companies": [
+            "FigmaStudio",
+            "DesignHouse"
+          ]
+        },
+        "score_breakdown": {
+          "skills": 68,
+          "experience": 72,
+          "education": 78,
+          "communication": 85
+        },
+        "red_flags": [
+          "Lacks TypeScript and backend experience for senior role"
+        ],
+        "standout_positives": [
+          "Strong UI/UX portfolio",
+          "15-day notice period",
+          "React fundamentals solid"
+        ]
+      }
+    },
+    {
+      "id": "c-3",
+      "jobId": "job-2",
+      "name": "Meera Nair",
+      "email": "meera.nair@example.com",
+      "phone": "+91 99887 56789",
+      "location": "Bangalore",
+      "currentCompany": "IndusInd HR Services",
+      "currentDesignation": "HR Manager",
+      "experienceYears": 6,
+      "currentSalary": "750000",
+      "expectedSalary": "950000",
+      "noticePeriod": "30 days",
+      "linkedinUrl": "https://linkedin.com/in/meeranair",
+      "resumePath": "",
+      "resumeOriginalName": "",
+      "appliedDate": "2026-06-22T09:00:00Z",
+      "status": "Shortlisted",
+      "notes": "",
+      "aiResult": {
+        "overall_score": 88,
+        "match_label": "Strong Match",
+        "summary": "Meera brings 6 years of end-to-end HR operations experience with a proven track record in recruitment, payroll, and employee relations. Her manufacturing industry exposure is highly relevant. Salary expectations are within budget.",
+        "skills_match": [
+          {
+            "skill": "HR Operations",
+            "matched": true,
+            "evidence": "6 years HR operations experience"
+          },
+          {
+            "skill": "Recruiting",
+            "matched": true,
+            "evidence": "Full-cycle recruitment at IndusInd"
+          },
+          {
+            "skill": "Employee Engagement",
+            "matched": true,
+            "evidence": "Led 5+ engagement programs annually"
+          }
+        ],
+        "extracted_info": {
+          "skills": [
+            "HR Operations",
+            "Recruiting",
+            "Employee Relations",
+            "Payroll",
+            "HRIS",
+            "WorkIndia"
+          ],
+          "experience": "6 years",
+          "education": "MBA Human Resources, Symbiosis University 2020",
+          "certifications": [
+            "SHRM-CP"
+          ],
+          "previous_companies": [
+            "IndusInd HR Services",
+            "Manpower Group"
+          ]
+        },
+        "score_breakdown": {
+          "skills": 90,
+          "experience": 88,
+          "education": 92,
+          "communication": 85
+        },
+        "red_flags": [],
+        "standout_positives": [
+          "6 years HR experience",
+          "MBA in HR from top university",
+          "SHRM certified"
+        ]
+      }
+    }
+  ],
+  "interviewSlots": [
+    {
+      "id": "slot-1",
+      "userId": "usr-1",
+      "date": "2026-06-28",
+      "time": "10:00 AM",
+      "duration": "45 min",
+      "status": "Booked",
+      "candidateId": "c-1",
+      "candidateName": "Rahul Sharma",
+      "jobId": "job-1"
+    },
+    {
+      "id": "slot-2",
+      "userId": "usr-1",
+      "date": "2026-06-28",
+      "time": "11:00 AM",
+      "duration": "45 min",
+      "status": "Booked",
+      "candidateId": "c-1782217835143",
+      "candidateName": "Aaditya ",
+      "jobId": "job-1782217706774"
+    },
+    {
+      "id": "slot-3",
+      "userId": "usr-1",
+      "date": "2026-06-29",
+      "time": "02:00 PM",
+      "duration": "60 min",
+      "status": "Booked",
+      "candidateId": "c-1782217835143",
+      "candidateName": "Aaditya ",
+      "jobId": "job-1782217706774"
+    }
+  ]
+}
